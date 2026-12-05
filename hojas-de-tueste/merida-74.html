@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Hoja de tueste — Mérida 74</title>
+<style>
+  @page { size: letter landscape; margin: 0.35in; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Helvetica Neue", Arial, sans-serif; font-size: 8.6pt; color: #1a1a1a; }
+  .sheet { width: 10.3in; height: 7.8in; display: flex; flex-direction: column; gap: 6px; }
+  header { display: flex; align-items: flex-end; justify-content: space-between; border-bottom: 2px solid #1a1a1a; padding-bottom: 4px; }
+  header h1 { font-size: 16pt; margin: 0; letter-spacing: 0.2px; }
+  header .sub { font-size: 8.5pt; color: #555; margin-top: 2px; }
+  header .fill { display: flex; gap: 14px; font-size: 9pt; }
+  header .fill span { white-space: nowrap; }
+  .line { display: inline-block; border-bottom: 1px solid #555; min-width: 70px; height: 11px; vertical-align: bottom; }
+  .line.s { min-width: 28px; } .line.l { min-width: 120px; }
+  .row { display: flex; gap: 6px; }
+  .box { border: 1px solid #999; border-radius: 3px; padding: 4px 6px; }
+  .box h2 { font-size: 8.5pt; text-transform: uppercase; letter-spacing: 0.6px; margin: 0 0 3px; color: #1f4e8c; }
+  dl { display: grid; grid-template-columns: auto 1fr; gap: 1px 8px; margin: 0; }
+  dt { color: #555; white-space: nowrap; } dd { margin: 0; font-weight: 600; }
+  table { width: 100%; border-collapse: collapse; }
+  th, td { border: 1px solid #999; padding: 2px 4px; text-align: center; vertical-align: middle; }
+  th { background: #e8eef7; font-size: 7.8pt; }
+  td.k { text-align: left; font-weight: 600; white-space: nowrap; }
+  .main th.grp-plan { background: #1f4e8c; color: #fff; }
+  .main th.grp-real { background: #555; color: #fff; }
+  .main td { height: 31px; }
+  .main td.plan { background: #f4f7fb; }
+  .main .chg { font-weight: 700; color: #b3261e; }
+  .note { font-size: 7.8pt; color: #333; }
+  .tol td, .tol th { padding: 1px 4px; }
+  .check { display: inline-block; width: 9px; height: 9px; border: 1px solid #555; margin: 0 2px -1px 6px; }
+  .grow { flex: 1; }
+  .score td { height: 18px; }
+</style>
+</head>
+<body>
+<div class="sheet">
+
+  <header>
+    <div>
+      <h1>Hoja de tueste — Mérida 74</h1>
+      <div class="sub">Santoker R3 · Perfil v1 (batch A) · Origin 58</div>
+    </div>
+    <div class="fill">
+      <span>Fecha: <span class="line"></span></span>
+      <span>Batch n.º <span class="line s"></span> del día</span>
+      <span>Tostador: <span class="line"></span></span>
+      <span>Lote verde: <span class="line"></span></span>
+    </div>
+  </header>
+
+  <!-- PARTE SUPERIOR: GRANO Y PROCESO -->
+  <div class="row">
+    <div class="box" style="flex: 1.7;">
+      <h2>Información del grano</h2>
+      <div class="row" style="gap: 14px;">
+        <dl style="flex:1">
+          <dt>Origen</dt><dd>Santa Cruz, Mérida, Venezuela</dd>
+          <dt>Finca</dt><dd>Finca La Curva</dd>
+          <dt>Variedades</dt><dd>Villanueva, Castillo</dd>
+          <dt>Altitud</dt><dd>1.600 m s. n. m.</dd>
+          <dt>Proceso</dt><dd>Lavado</dd>
+          <dt>Cosecha / llegada</dt><dd>2026 / noviembre 2026</dd>
+        </dl>
+        <dl style="flex:1">
+          <dt>Humedad</dt><dd>12,3 % (alta)</dd>
+          <dt>Densidad libre</dt><dd>668 g/L (media)</dd>
+          <dt>Precio verde</dt><dd>$4,25/lb · saco 150 lb</dd>
+          <dt>Nivel de tueste</dt><dd>Medio</dd>
+          <dt>Notas objetivo</dt><dd>Azúcar morena · cacao · naranja</dd>
+          <dt>Uso</dt><dd>Espresso, filtro · Rooted 50 %</dd>
+        </dl>
+      </div>
+    </div>
+
+    <div class="box" style="flex: 0.8;">
+      <h2>Ajustes fijos de la máquina</h2>
+      <dl>
+        <dt>Carga</dt><dd>2,9 kg verde</dd>
+        <dt>Precalentamiento</dt><dd>15 min · estable con gas apagado</dd>
+        <dt>Temp. de carga</dt><dd>186 °C (184–188)</dd>
+        <dt>Tambor</dt><dd>75 RPM</dd>
+        <dt>Ventilador</dt><dd>45 % todo el tueste</dd>
+        <dt>Gas máximo de uso</dt><dd>1,0 kPa = 100 %</dd>
+      </dl>
+    </div>
+
+    <div class="box" style="flex: 0.85;">
+      <h2>Condiciones del día</h2>
+      <dl>
+        <dt>Temp. garaje</dt><dd><span class="line"></span> °C</dd>
+        <dt>Humedad garaje</dt><dd><span class="line"></span> %</dd>
+        <dt>Humedad verde hoy</dt><dd><span class="line"></span> %</dd>
+        <dt>Pa vacío 45/60/75 %</dt><dd><span class="line s"></span>/<span class="line s"></span>/<span class="line s"></span></dd>
+        <dt>Primer batch del día</dt><dd>Sí<span class="check"></span> No<span class="check"></span></dd>
+        <dt>Cambio que se prueba</dt><dd><span class="line l"></span></dd>
+      </dl>
+    </div>
+  </div>
+
+  <!-- PARTE CENTRAL: PARÁMETROS POR TIEMPO Y TEMPERATURA -->
+  <div class="box grow" style="display:flex; flex-direction:column;">
+    <h2>Parámetros a seguir por tiempo y temperatura</h2>
+    <table class="main">
+      <thead>
+        <tr>
+          <th rowspan="2" style="width:13%">Momento</th>
+          <th colspan="6" class="grp-plan">Objetivo</th>
+          <th colspan="5" class="grp-real">Real</th>
+        </tr>
+        <tr>
+          <th>Tiempo</th><th>BT °C</th><th>RoR °C/min</th><th>Gas</th><th>Damper</th><th>Pa</th>
+          <th>Tiempo</th><th>BT °C</th><th>RoR</th><th>Gas</th><th>Damper / Pa</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td class="k">Carga</td><td class="plan">0:00</td><td class="plan">186</td><td class="plan">—</td><td class="plan">70 %</td><td class="plan">45 %</td><td class="plan">20</td><td></td><td></td><td></td><td></td><td></td></tr>
+        <tr><td class="k">Punto de retorno</td><td class="plan">0:52</td><td class="plan">~74</td><td class="plan">—</td><td class="plan">70 %</td><td class="plan">45 %</td><td class="plan">20</td><td></td><td></td><td></td><td></td><td></td></tr>
+        <tr><td class="k">Fin de secado</td><td class="plan">~4:00</td><td class="plan">140</td><td class="plan">16–17</td><td class="plan chg">45 %</td><td class="plan chg">60 %</td><td class="plan">22</td><td></td><td></td><td></td><td></td><td></td></tr>
+        <tr><td class="k">Amarillo</td><td class="plan">4:45</td><td class="plan">~150</td><td class="plan">~12,5</td><td class="plan">45 %</td><td class="plan">60 %</td><td class="plan">22</td><td></td><td></td><td></td><td></td><td></td></tr>
+        <tr><td class="k">Mitad de Maillard</td><td class="plan">~6:30</td><td class="plan">170</td><td class="plan">~10,5</td><td class="plan chg">35 %</td><td class="plan">60 %</td><td class="plan">22</td><td></td><td></td><td></td><td></td><td></td></tr>
+        <tr><td class="k">Antes del crack</td><td class="plan">~8:45</td><td class="plan">191</td><td class="plan">~8,5</td><td class="plan chg">20 % directo</td><td class="plan chg">75 %</td><td class="plan">25</td><td></td><td></td><td></td><td></td><td></td></tr>
+        <tr><td class="k">Primer crack</td><td class="plan">9:40–10:00</td><td class="plan">199–201</td><td class="plan">7–8</td><td class="plan">bajar poco a poco</td><td class="plan">75 %</td><td class="plan">25</td><td></td><td></td><td></td><td></td><td></td></tr>
+        <tr><td class="k">Descarga</td><td class="plan">FC + 2:00 (~11:50)</td><td class="plan">211–213</td><td class="plan">4,5–5</td><td class="plan">mín. 1 %</td><td class="plan">75 %</td><td class="plan">25</td><td></td><td></td><td></td><td></td><td></td></tr>
+      </tbody>
+    </table>
+    <div class="note" style="margin-top:4px;">
+      <b style="color:#b3261e">En rojo:</b> cambios de gas y damper. &nbsp;·&nbsp;
+      <b>Regla:</b> si el RoR deja de bajar o sube durante 30 s, bajar el gas 5 % en ese momento. &nbsp;·&nbsp;
+      El damper solo se mueve a 140 °C y antes del crack. &nbsp;·&nbsp; Descargar por tiempo (2:00 tras el primer crack) y anotar la temperatura.
+    </div>
+    <div style="margin-top:6px;">Cambios fuera del plan (tiempo · BT · qué y por qué): <span class="line" style="min-width:62%"></span></div>
+    <div style="margin-top:8px;"><span class="line" style="min-width:100%"></span></div>
+  </div>
+
+  <!-- PARTE INFERIOR: RESULTADOS, TOLERANCIAS Y CATA -->
+  <div class="row">
+    <div class="box" style="flex: 1.1;">
+      <h2>Resultado del batch</h2>
+      <table class="tol">
+        <tr><th>Indicador</th><th>Objetivo</th><th>Rango</th><th style="width:22%">Real</th></tr>
+        <tr><td class="k">Desarrollo</td><td>2:00 / 17 %</td><td>1:55–2:10 / 16,5–18 %</td><td></td></tr>
+        <tr><td class="k">Tiempo total</td><td>~11:50</td><td>11:45–12:00</td><td></td></tr>
+        <tr><td class="k">Temp. de descarga</td><td>~212 °C</td><td>211–213 °C</td><td></td></tr>
+        <tr><td class="k">Peso tostado / merma</td><td>2,48 kg / 14,5 %</td><td>14–15 %</td><td></td></tr>
+      </table>
+    </div>
+
+    <div class="box" style="flex: 1;">
+      <h2>Cata (día <span class="line s"></span> de reposo)</h2>
+      <table class="tol score">
+        <tr><th>Dulzor</th><th>Acidez</th><th>Cuerpo</th><th>Balance</th><th>¿Pan / cereal?</th></tr>
+        <tr><td>/10</td><td>/10</td><td>/10</td><td>/10</td><td>Sí<span class="check"></span> No<span class="check"></span></td></tr>
+      </table>
+      <div style="margin-top:4px;">Notas: <span class="line" style="min-width:82%"></span></div>
+      <div style="margin-top:6px;"><span class="line" style="min-width:100%"></span></div>
+    </div>
+
+    <div class="box" style="flex: 0.7;">
+      <h2>Decisión</h2>
+      <div>¿Dentro de rangos? Sí<span class="check"></span> No<span class="check"></span></div>
+      <div style="margin-top:4px;">Destino: Venta<span class="check"></span> Rooted<span class="check"></span></div>
+      <div style="margin-top:4px;">¿El cambio se queda? Sí<span class="check"></span> No<span class="check"></span></div>
+      <div style="margin-top:6px;">Muestra de referencia guardada<span class="check"></span></div>
+    </div>
+  </div>
+
+</div>
+</body>
+</html>

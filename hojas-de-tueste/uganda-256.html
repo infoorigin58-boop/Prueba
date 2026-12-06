@@ -30,6 +30,16 @@
   .note { font-size: 9pt; color: #333; margin-top: 5px; }
   .tol td, .tol th { padding: 2px 6px; font-size: 9.5pt; }
   .grow { flex: 1; }
+
+  .main th, .main td { padding: 4px 4px; }
+  .main th.lab, .main td.lab { text-align: left; width: 13%; background: #e8eef7; font-weight: 700; font-size: 10pt; }
+  .main th.mom { font-size: 9.5pt; background: #e8eef7; }
+  .main td.temp { font-size: 17pt; font-weight: 700; background: #f4f7fb; height: 40px; }
+  .main td.chg { font-size: 13.5pt; font-weight: 700; color: #b3261e; background: #fdf1f0; height: 40px; }
+  .main td.same { color: #888; font-size: 10.5pt; height: 40px; }
+  .main td.ref { color: #333; font-size: 11.5pt; height: 32px; }
+  .main tr.sep td { border-top: 2px solid #555; }
+  .tiny { font-size: 8.5pt; font-weight: 400; }
 </style>
 </head>
 <body>
@@ -81,23 +91,14 @@
   <div class="box grow" style="display:flex; flex-direction:column;">
     <h2>Cambios por temperatura</h2>
     <table class="main">
-      <thead>
-        <tr>
-          <th rowspan="2" style="width:22%">Momento</th>
-          <th rowspan="2" style="width:15%">BT °C</th>
-          <th colspan="3" class="grp-act">Cambio</th>
-        </tr>
-        <tr>
-          <th style="width:25%">Gas</th><th style="width:19%">Damper</th><th style="width:19%">Aire (ventilador)</th>
-        </tr>
-      </thead>
+      <thead><tr><th class="lab">Momento</th><th class="mom">Carga</th><th class="mom">Fin de secado</th><th class="mom">Maillard</th><th class="mom">Antes del crack</th><th class="mom">Primer crack</th><th class="mom">Descarga</th></tr></thead>
       <tbody>
-        <tr><td class="k">Carga</td><td class="temp">185</td><td class="chg">65 %</td><td class="chg">45 %</td><td class="chg">45 %</td></tr>
-        <tr><td class="k">Fin de secado</td><td class="temp">145</td><td class="chg">45 %</td><td class="chg">60 %</td><td class="same">45 %</td></tr>
-        <tr><td class="k">Maillard</td><td class="temp">170</td><td class="chg">35 %</td><td class="same">sin cambio</td><td class="same">45 %</td></tr>
-        <tr><td class="k">Antes del crack</td><td class="temp">191</td><td class="chg">20 % directo</td><td class="chg">75 %</td><td class="same">45 %</td></tr>
-        <tr><td class="k">Primer crack</td><td class="temp">~200</td><td class="chg">bajar a 10–15 %</td><td class="same">sin cambio</td><td class="same">45 %</td></tr>
-        <tr><td class="k">Descarga</td><td class="temp">212–213</td><td class="same">mínimo 1 %</td><td class="same">sin cambio</td><td class="same">45 %</td></tr>
+        <tr><td class="lab">BT °C</td><td class="temp">185</td><td class="temp">145</td><td class="temp">170</td><td class="temp">191</td><td class="temp">~200</td><td class="temp">212–213</td></tr>
+        <tr><td class="lab">Gas</td><td class="chg">65 %</td><td class="chg">45 %</td><td class="chg">35 %</td><td class="chg">20 % directo</td><td class="chg">10–15 %</td><td class="chg">mínimo</td></tr>
+        <tr><td class="lab">Damper</td><td class="chg">45 %</td><td class="chg">60 %</td><td class="same">sin cambio</td><td class="chg">75 %</td><td class="same">sin cambio</td><td class="same">sin cambio</td></tr>
+        <tr><td class="lab">Aire (ventilador)</td><td class="chg">45 %</td><td class="same">45 %</td><td class="same">45 %</td><td class="same">45 %</td><td class="same">45 %</td><td class="same">45 %</td></tr>
+        <tr class="sep"><td class="lab">Tiempo aprox.</td><td class="ref">0:00</td><td class="ref">~4:20</td><td class="ref">~6:30</td><td class="ref">~8:50</td><td class="ref">9:40–10:00</td><td class="ref">12:00–12:15</td></tr>
+        <tr><td class="lab">Pa</td><td class="ref">20</td><td class="ref">22</td><td class="ref">22</td><td class="ref">25</td><td class="ref">25</td><td class="ref">25</td></tr>
       </tbody>
     </table>
     <div class="note">

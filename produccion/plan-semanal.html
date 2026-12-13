@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><title>Plan de tueste semanal</title>
+<style>
+@page { size: letter landscape; margin: 0.35in; }
+* { box-sizing: border-box; }
+body { margin:0; font-family:"Helvetica Neue", Arial, sans-serif; font-size:9.5pt; color:#1a1a1a; }
+.sheet { width:10.3in; height:7.7in; display:flex; flex-direction:column; gap:7px; }
+header { display:flex; justify-content:space-between; align-items:flex-end; border-bottom:2px solid #1a1a1a; padding-bottom:4px; }
+h1 { font-size:19pt; margin:0; }
+.fields { font-size:10pt; display:flex; gap:22px; }
+.fields span { display:inline-block; border-bottom:1px solid #555; width:1.5in; margin-left:4px; }
+.box { border:1px solid #999; border-radius:3px; padding:5px 7px; }
+h2 { font-size:9pt; text-transform:uppercase; letter-spacing:.6px; margin:0 0 3px; color:#1f4e8c; }
+h2 small { text-transform:none; letter-spacing:0; color:#666; font-weight:400; }
+table { width:100%; border-collapse:collapse; }
+th, td { border:1px solid #999; text-align:center; }
+th { background:#e8eef7; font-size:8.5pt; padding:2px 3px; line-height:1.15; }
+th.grp { background:#1f4e8c; color:#fff; }
+td { height:0.29in; }
+td.cafe { text-align:left; padding-left:6px; font-weight:600; width:1.15in; background:#f7f9fc; }
+td.res { background:#fdf6e3; }
+tr.tot td { border-top:2px solid #555; font-weight:700; }
+.row { display:flex; gap:7px; }
+.ref { font-size:8.8pt; line-height:1.35; }
+.ref table td, .ref table th { height:auto; padding:1px 4px; font-size:8.5pt; }
+.formula { font-size:8.3pt; color:#444; margin-top:3px; }
+</style></head><body><div class="sheet">
+<header><h1>Plan de tueste semanal</h1>
+<div class="fields"><div>Semana:<span></span></div><div>Fecha:<span></span></div></div></header>
+
+<div class="box">
+<h2>1 · Pedidos de la semana <small>(en bolsas)</small></h2>
+<table style="table-layout:fixed"><colgroup><col style="width:1.15in"><col><col><col><col><col><col><col style="width:0.8in"><col style="width:0.9in"><col style="width:1.1in"></colgroup>
+<tr><th rowspan="2">Café</th><th class="grp" colspan="6">Wholesale 5 lb (bolsas por cliente)</th><th rowspan="2">Total<br>5 lb</th><th rowspan="2">340 g<br>(bolsas)</th><th rowspan="2">Kg<br>necesarios</th></tr>
+<tr><th>Cra</th><th>Alp</th><th>Med</th><th>Mae</th><th>&nbsp;</th><th>&nbsp;</th></tr>
+<tr><td class="cafe">Mérida</td><td class=""></td><td class=""></td><td class=""></td><td class=""></td><td class=""></td><td class=""></td><td class=""></td><td class=""></td><td class="res"></td></tr><tr><td class="cafe">Colombia</td><td class=""></td><td class=""></td><td class=""></td><td class=""></td><td class=""></td><td class=""></td><td class=""></td><td class=""></td><td class="res"></td></tr><tr><td class="cafe">Guatemala</td><td class=""></td><td class=""></td><td class=""></td><td class=""></td><td class=""></td><td class=""></td><td class=""></td><td class=""></td><td class="res"></td></tr><tr><td class="cafe">Guji</td><td class=""></td><td class=""></td><td class=""></td><td class=""></td><td class=""></td><td class=""></td><td class=""></td><td class=""></td><td class="res"></td></tr><tr><td class="cafe">Decaf</td><td class=""></td><td class=""></td><td class=""></td><td class=""></td><td class=""></td><td class=""></td><td class=""></td><td class=""></td><td class="res"></td></tr><tr><td class="cafe"></td><td class=""></td><td class=""></td><td class=""></td><td class=""></td><td class=""></td><td class=""></td><td class=""></td><td class=""></td><td class="res"></td></tr><tr><td class="cafe"></td><td class=""></td><td class=""></td><td class=""></td><td class=""></td><td class=""></td><td class=""></td><td class=""></td><td class=""></td><td class="res"></td></tr>
+</table>
+<div class="formula"><b>Kg necesarios</b> = (bolsas 5 lb × 2,27) + (bolsas 340 g × 0,34)</div>
+</div>
+
+<div class="row">
+<div class="box" style="flex:1">
+<h2>2 · Tostado en existencia <small>(pesar todo)</small></h2>
+<table>
+<tr><th>Café</th><th>Bolsas<br>5 lb</th><th>Bolsas<br>340 g</th><th>Granel<br>(kg)</th><th>Total<br>kg</th></tr>
+<tr><td class="cafe">Mérida</td><td class=""></td><td class=""></td><td class=""></td><td class="res"></td></tr><tr><td class="cafe">Colombia</td><td class=""></td><td class=""></td><td class=""></td><td class="res"></td></tr><tr><td class="cafe">Guatemala</td><td class=""></td><td class=""></td><td class=""></td><td class="res"></td></tr><tr><td class="cafe">Guji</td><td class=""></td><td class=""></td><td class=""></td><td class="res"></td></tr><tr><td class="cafe">Decaf</td><td class=""></td><td class=""></td><td class=""></td><td class="res"></td></tr><tr><td class="cafe"></td><td class=""></td><td class=""></td><td class=""></td><td class="res"></td></tr><tr><td class="cafe"></td><td class=""></td><td class=""></td><td class=""></td><td class="res"></td></tr>
+</table>
+</div>
+<div class="box" style="flex:1.15">
+<h2>3 · A tostar</h2>
+<table>
+<tr><th>Café</th><th>Necesario<br>kg (1)</th><th>Existencia<br>kg (2)</th><th>Faltante<br>kg</th><th>Batches</th><th>Verde<br>kg</th></tr>
+<tr><td class="cafe">Mérida</td><td class=""></td><td class=""></td><td class=""></td><td class=""></td><td class=""></td></tr><tr><td class="cafe">Colombia</td><td class=""></td><td class=""></td><td class=""></td><td class=""></td><td class=""></td></tr><tr><td class="cafe">Guatemala</td><td class=""></td><td class=""></td><td class=""></td><td class=""></td><td class=""></td></tr><tr><td class="cafe">Guji</td><td class=""></td><td class=""></td><td class=""></td><td class=""></td><td class=""></td></tr><tr><td class="cafe">Decaf</td><td class=""></td><td class=""></td><td class=""></td><td class=""></td><td class=""></td></tr><tr><td class="cafe"></td><td class=""></td><td class=""></td><td class=""></td><td class=""></td><td class=""></td></tr><tr><td class="cafe"></td><td class=""></td><td class=""></td><td class=""></td><td class=""></td><td class=""></td></tr>
+<tr class="tot"><td class="cafe">Total</td><td></td><td></td><td></td><td class="res"></td><td class="res"></td></tr>
+</table>
+</div>
+</div>
+
+<div class="row">
+<div class="box ref" style="flex:1.3">
+<h2>Cálculos</h2>
+<b>Faltante</b> = necesario − existencia. Si sale negativo, no hay que tostar ese café.<br>
+<b>Batches</b> = faltante ÷ 2,5 kg (1 batch ≈ 2,5 kg tostado). <b>Redondear siempre hacia arriba.</b><br>
+<b>Verde</b> = batches × 2,9 kg.<br>
+<b>Total kg en existencia</b> = (bolsas 5 lb × 2,27) + (bolsas 340 g × 0,34) + granel.
+</div>
+<div class="box ref" style="flex:1">
+<h2>Conversiones rápidas</h2>
+<table>
+<tr><th>Bolsas 5 lb</th><td>1 = 2,27</td><td>2 = 4,54</td><td>3 = 6,80</td><td>4 = 9,07</td><td>5 = 11,34</td></tr>
+<tr><th>Bolsas 340 g</th><td>5 = 1,70</td><td>10 = 3,40</td><td>15 = 5,10</td><td>20 = 6,80</td><td>30 = 10,20</td></tr>
+<tr><th>Batches</th><td>1 ≈ 2,5</td><td>2 ≈ 5,0</td><td>3 ≈ 7,5</td><td>4 ≈ 10,0</td><td>5 ≈ 12,5</td></tr>
+</table>
+<div class="formula">Valores en kg de café tostado. 1 batch = 2,9 kg verde, merma ~14 %.</div>
+</div>
+</div>
+</div></body></html>
